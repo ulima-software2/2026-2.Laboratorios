@@ -21,7 +21,7 @@
 
 ---
 
-## Parte A — Caja blanca: camino básico (10 puntos)
+## Parte A — Caja blanca: camino básico (1 punto)
 
 ### Función bajo prueba
 
